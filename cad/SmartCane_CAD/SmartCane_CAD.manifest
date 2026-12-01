@@ -1,0 +1,10 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "script",
+	"author": "",
+	"description": {
+		"": "Smart cane for the visually impaired - generates printable parts and exports .f3d / STEP / STL"
+	},
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}

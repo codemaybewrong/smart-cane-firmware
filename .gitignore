@@ -1,0 +1,9 @@
+# OMC 작업 상태
+.omc/
+
+# Claude 프로젝트 지침
+CLAUDE.md
+
+# PlatformIO 설정·빌드 산출물
+platformio.ini
+.pio/

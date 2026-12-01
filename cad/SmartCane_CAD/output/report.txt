@@ -1,0 +1,6 @@
+01_Box_Base               56.0 x  34.5 x  96.0 mm    45.7 cm3  (PETG 100%:  58.0 g)
+02_Box_Cover              57.5 x  21.5 x  96.0 mm    27.7 cm3  (PETG 100%:  35.2 g)
+03_Internal_Plate         50.0 x   2.0 x  90.0 mm     7.3 cm3  (PETG 100%:   9.3 g)
+04_Box_Shaft_Clamp        29.6 x  45.5 x  40.0 mm    18.9 cm3  (PETG 100%:  24.0 g)
+05_Floor_Sensor_Clamp     43.2 x  66.3 x  30.3 mm    19.0 cm3  (PETG 100%:  24.1 g)
+06_T_Grip_Handle          30.0 x 136.0 x  75.0 mm   103.1 cm3  (PETG 100%: 131.0 g)
