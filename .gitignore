@@ -4,6 +4,5 @@
 # Claude 프로젝트 지침
 CLAUDE.md
 
-# PlatformIO 설정·빌드 산출물
-platformio.ini
+# PlatformIO 빌드 산출물
 .pio/
